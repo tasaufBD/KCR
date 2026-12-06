@@ -50,7 +50,7 @@ The full wiring notes are in the comment at the top of the sketch.
 
 1. Install the Arduino-ESP32 core 3.x (I used 3.3.5 with Arduino IDE 2.3.7).
 2. Install two libraries from the Library Manager: **U8g2** and **WebSockets** by Markus Sattler.
-3. Open `kids_robot_v2/kids_robot_v2.ino`, pick your ESP32-S3 board, and upload.
+3. Open `KCR_main/KCR_main.ino`, pick your ESP32-S3 board, and upload.
 4. Join the WiFi network **KidsBot** (the password is in the sketch, so change it) and open `http://192.168.4.1`.
 
 If your phone drops the network because it has no internet, tell it to stay connected.
